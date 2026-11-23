@@ -94,7 +94,12 @@ permission check before each release.
 7. **What's new page:** `runtime.onInstalled` with reason `"update"` opens a
    one-screen summary of new features. Only for feature releases, never for
    patch fixes, to stay non-intrusive.
-8. Ship, then reply to the people who asked for it.
+8. Ship, then reply to the people who asked for it. **In the same
+   submission:** the drafted privacy URL
+   (`aadisanjay.github.io/FocusTicker/privacy.html`), corrected data
+   disclosures (no "Personally identifiable" or "Authentication" info), and
+   the rewritten description (no brand-name list). After it's approved, check
+   that the listing's privacy link loads.
 
 **x.com trade-off (decide before coding):**
 - *Static manifest:* new installs get X automatically. But the update adds a

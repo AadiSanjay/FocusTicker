@@ -22,8 +22,10 @@ Full plan, cycles, and cut list: [ROADMAP.md](ROADMAP.md).
   privacy-policy URLs return 404.
 
 ## Next step
-0. **Urgent:** the store's privacy-policy link 404s (confirmed). The file is
-   on GitHub, so turn on GitHub Pages (Settings → Pages → `main` / root). Then fix the data-disclosure boxes
+0. **Privacy link:** updated in the dashboard on 2026-11-23 to
+   https://aadisanjay.github.io/FocusTicker/privacy.html. **Saved as a draft only, not submitted.** The public listing still links to
+   the 404. Decision (2026-11-23): submit it **together with v1.1** (see the
+   Cycle 1 ship step in ROADMAP.md). Then fix the data-disclosure boxes
    in the dashboard (see HISTORY.md).
 1. **Cycle 0:** update the resume (60+ → 80 users, 5.0★) and check which
    first-year programs are still open. Then the v1 explain-back, starting

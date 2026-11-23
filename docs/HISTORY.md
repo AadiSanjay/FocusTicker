@@ -7,7 +7,8 @@ and the difference is noted.
 ## Identity
 - Store item ID: `pghicmhngfmldcnoglcodkbaiaknjlah`
 - Store: https://chromewebstore.google.com/detail/focusticker/pghicmhngfmldcnoglcodkbaiaknjlah
-- Repo: https://github.com/AadiSanjay/ChromeExt4SocialMedia
+- Repo: https://github.com/AadiSanjay/FocusTicker (renamed from
+  `ChromeExt4SocialMedia`; the old URL redirects)
 - Published version: `1.0.0`, last updated Oct 5, 2026 (confirmed on the
   store listing, 2026-11-23). 80 users, 5.0★ from 7 ratings.
 - Similar extensions shown next to it on the store: StayFocusd (a blocker),
@@ -85,9 +86,15 @@ and the difference is noted.
   rejected.
 - **Confirmed:** the store listing links to the `github.io/.../privacy.html`
   URL, which returns 404.
-- **Fix:** turn on GitHub Pages (Settings → Pages → `main` / root). The file
-  is already there. No store resubmission is needed, because the URL doesn't
-  change.
+- **Real cause (found 2026-11-23):** the repo was **renamed** from
+  `ChromeExt4SocialMedia` to `FocusTicker`. GitHub redirects git and web
+  URLs for renamed repos, but **not GitHub Pages URLs**. Pages was on the
+  whole time. The page now lives at
+  https://aadisanjay.github.io/FocusTicker/privacy.html (returns 200).
+- **Fix:** change the privacy-policy URL in the store dashboard to the new
+  address.
+- Lesson: renaming a repo silently breaks any Pages link already in use
+  elsewhere (store listing, resume, LinkedIn).
 - Lesson: my local clone was behind GitHub. Run `git pull` before starting
   work.
 
