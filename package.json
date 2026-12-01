@@ -1,0 +1,27 @@
+{
+  "name": "social-media-ticker",
+  "version": "1.0.0",
+  "description": "FocusTicker is a lightweight Chrome extension that helps you stay aware of how much time you spend on distracting websites without blocking them or interrupting your browsing.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AadiSanjay/FocusTicker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AadiSanjay/FocusTicker/issues"
+  },
+  "homepage": "https://github.com/AadiSanjay/FocusTicker#readme",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}

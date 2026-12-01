@@ -37,7 +37,11 @@
         "*://*.snapchat.com/*",
         "*://*.twitch.tv/*"
       ],
-      "js": ["content.js"]
+      "js": [
+        "formatTime.js",
+        "content.js"
+      ]
+      
     }
   ],
 
