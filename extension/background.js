@@ -1,18 +1,6 @@
 let refreshQueue = Promise.resolve();
-
-const trackedDomains = new Set([
-    "linkedin.com",
-    "youtube.com",
-    "instagram.com",
-    "tiktok.com",
-    "reddit.com",
-    "twitter.com",
-    "facebook.com",
-    "pinterest.com",
-    "snapchat.com",
-    "twitch.tv"
-]);
-
+import { getTrackedDomain } from '/getTrackedDomain.js'
+import { getLocalDate } from '/getLocalDate.js'
 function queueRefresh() {
     refreshQueue = refreshQueue
         .then(() => refreshSession())
@@ -38,22 +26,6 @@ function queueCheckpoint() {
         .catch((error) => {
             console.error("Error in queueCheckpoint:", error);
         });
-}
-
-function getTrackedDomain(hostname) {
-    for (const domain of trackedDomains) {
-        if (
-            hostname === domain ||
-            hostname.endsWith("." + domain)
-        ) {
-            return domain;
-        }
-    }
-    return null;
-}
-
-function getLocalDate() {
-    return new Date().toLocaleDateString("sv-SE");
 }
 
 async function ensureCheckpointAlarm() {
