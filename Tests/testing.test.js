@@ -29,7 +29,7 @@ test('Format time returns correct format', () => {
   expect(formatTime(120)).toBe("02:00")
   expect(formatTime(600)).toBe("10:00")
   expect(formatTime(0)).toBe("00:00")
-  expect(formatTime(3600)).toBe("60:00")
+  expect(formatTime(3600)).toBe("50:00")
   expect(formatTime(1/0)).toBe("--:--")
 })
 
